@@ -1,0 +1,21 @@
+name: breast_cancer_tda
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy=1.26.0
+  - pandas=2.1.1
+  - scipy=1.11.3
+  - scikit-learn=1.3.2
+  - matplotlib=3.8.0
+  - seaborn=0.12.2
+  - openpyxl=3.1.2
+  - tqdm=4.66.1
+  
+  # TDA libraries
+  - pip
+  - pip:
+      - ripser==0.6.4
+      - persim==0.3.6
+      - gudhi==3.9.0
