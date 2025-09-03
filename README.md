@@ -137,7 +137,7 @@ Instead, we provide the **scripts** required to preprocess and reproduce all res
 If you use this code or pipeline, please cite our paper:
 
 ```
-[Your Paper Citation Here]
+[Paper Citation Here]
 ```
 
 ---
@@ -148,3 +148,4 @@ This project is released under the **MIT License** (see `LICENSE`).
 You are free to use, modify, and distribute the code with attribution.
 
 ---
+
